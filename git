@@ -1,0 +1,20 @@
+create one folder.
+Go inside of that folder.
+Right click, open git bash
+To initialize git inside this folder run git init command.
+Do configuration by giving user name and email.
+run this command
+. git config --global user.name "name"
+. git config --global user.email "abc@gmail.com"
+to move files working directory to staging area run the following
+. To add specific file git add filename
+. To add all files git add .
+. To add files with certain extention git add *.extension
+Examples :- git add *.java  , git add *.py
+To move files from staging area to local repository git commit - m "message"
+To commit particular files
+git commit filename -m "message"
+To see git hidden files ls-a
+To see the history of commits done git log
+To link local repository to remote repository  . git remote add alias [remote repository url]
+To send files from local repository to remote repository  . git push alias master
